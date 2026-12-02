@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.local.example
+!.env.example
+
+# ESP32 credentials
+secrets.h
+
+# ESP32 build
+build/
+*.bin
+*.elf
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Vercel
+.vercel/
